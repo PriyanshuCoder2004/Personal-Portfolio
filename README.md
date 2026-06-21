@@ -2,7 +2,7 @@
 
 Welcome to the repository of my personal portfolio website. Built with a modern, futuristic space-neon aesthetic, this web application features interactive 3D WebGL graphics, elegant glassmorphic cards, fluid micro-animations, and a responsive layout optimized for all device sizes (mobile, tablet, laptop, desktop).
 
-🚀 **Live Preview**: [Priyanshu Arya - Portfolio](http://localhost:5173/) *(Local Dev Server)*
+🚀 **Live Preview**: [Priyanshu Arya - Portfolio](https://personal-portfolio-tau-five-91.vercel.app/)
 
 ---
 
