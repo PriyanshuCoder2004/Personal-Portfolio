@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-darkBg: #05050c;
+  --color-darkCard: rgba(255, 255, 255, 0.015);
+  --color-neonCyan: #00f2fe;
+  --color-neonPurple: #a100ff;
+  --color-neonBlue: #4facfe;
+  
+  --font-sans: 'Outfit', 'Inter', sans-serif;
+  
+  --animate-pulse-slow: pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-slow: float 10s ease-in-out infinite;
+  --animate-glow-pulse: glow-pulse 3s infinite alternate;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(1deg); }
+}
+
+@keyframes glow-pulse {
+  0% { opacity: 0.3; }
+  100% { opacity: 0.7; }
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-darkBg);
+  color: #d1d5db;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image: 
+    radial-gradient(circle at 50% -20%, rgba(161, 0, 255, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 0% 40%, rgba(0, 242, 254, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 100% 80%, rgba(79, 172, 254, 0.08) 0%, transparent 40%);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #05050c;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 0, 255, 0.3);
+  border-radius: 4px;
+  border: 2px solid #05050c;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 242, 254, 0.6);
+}
+
+/* Custom CSS utilities */
+.text-glow-purple {
+  text-shadow: 0 0 20px rgba(161, 0, 255, 0.5);
+}
+.text-glow-cyan {
+  text-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+}
+
+.gradient-text-purple-blue {
+  background-image: linear-gradient(to right, var(--color-neonPurple), var(--color-neonBlue), var(--color-neonCyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-text-cyan-purple {
+  background-image: linear-gradient(to right, var(--color-neonCyan), var(--color-neonBlue), var(--color-neonPurple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Glassmorphism */
+.glass-card {
+  background: rgba(255, 255, 255, 0.015);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-card-hover {
+  transition: all 0.3s ease;
+}
+.glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.035);
+  border-color: rgba(0, 242, 254, 0.25);
+  box-shadow: 0 10px 40px 0 rgba(0, 242, 254, 0.1);
+}
+
+.glass-nav {
+  background: rgba(5, 5, 12, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Background Grid Overlays */
+.bg-grid-dots {
+  background-size: 32px 32px;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+.bg-grid-lines {
+  background-size: 60px 60px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+/* Neon glows */
+.neon-glow-cyan {
+  box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+}
+.neon-glow-purple {
+  box-shadow: 0 0 15px rgba(161, 0, 255, 0.4);
+}
+
+/* 3D tilt Perspective helper */
+.perspective-1000 {
+  perspective: 1000px;
+}
