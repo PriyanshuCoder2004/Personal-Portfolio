@@ -148,7 +148,7 @@ export default function SkillIcon({ name, className = "h-5 w-5" }) {
       if (name.includes('Structures') || name.includes('OOPs') || name.includes('CS') || name.includes('Concepts')) {
         return <Cpu className={`${className} text-neonPurple`} />;
       }
-      if (name.includes('CSS') || name.includes('Tailwind') || name.includes('Frontend') || name.includes('React') || name.includes('Next') || name.includes('Three') || name.includes('Framer')) {
+      if (name.includes('CSS') || name.includes('Tailwind') || name.includes('Frontend') || name.includes('React') || name.includes('Next') || name.includes('Three') || name.includes('Framer') || name.includes('Prisma')) {
         return <Layers className={`${className} text-neonCyan`} />;
       }
       if (name.includes('Node') || name.includes('Express') || name.includes('API') || name.includes('Backend')) {

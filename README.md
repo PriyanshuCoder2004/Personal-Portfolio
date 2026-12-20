@@ -110,7 +110,7 @@ This generates a production-optimized build in the `dist/` directory.
 
 - **Degree**: Bachelor of Technology - Computer Science Engineering (3rd Year)
 - **Institution**: Sagar Institute Of Science Technology And Research, Bhopal
-- **Stats**: CGPA 8.00/10 | 500+ DSA Problems Solved | 4+ Projects Built | 5+ Verified Credentials
+- **Stats**: CGPA 8.00/10 | 500+ DSA Problems Solved | 5+ Projects Built | 5+ Verified Credentials
 
 ---
 

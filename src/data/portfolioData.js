@@ -20,7 +20,7 @@ export const portfolioData = {
     resumeUrl: "/Priyanshu_Arya_Resume.pdf"
   },
   stats: [
-    { label: "Projects Built", value: "4+" },
+    { label: "Projects Built", value: "5+" },
     { label: "Problems Solved", value: "500+" },
     { label: "Current CGPA", value: "8.00/10" },
     { label: "Certifications", value: "5+" }
@@ -30,6 +30,7 @@ export const portfolioData = {
       category: "Languages",
       items: [
         { name: "JavaScript", icon: "Js" },
+        { name: "TypeScript", icon: "Ts" },
         { name: "C", icon: "C" },
         { name: "C++", icon: "Cpp" },
         { name: "Python", icon: "Py" }
@@ -50,6 +51,8 @@ export const portfolioData = {
       items: [
         { name: "Node.js", icon: "Node" },
         { name: "Express.js", icon: "Express" },
+        { name: "PostgreSQL", icon: "PostgreSQL" },
+        { name: "Prisma", icon: "Prisma" },
         { name: "MongoDB", icon: "Mongo" },
         { name: "VectorDB", icon: "VectorDB" }
       ]
@@ -87,6 +90,15 @@ export const portfolioData = {
   projects: [
     {
       id: 1,
+      title: "SkillBridge - Academia–Industry Placement Portal",
+      description: "Built a full-stack academia–industry placement portal uniting 4 role portals (Student, Faculty, Company, Admin) for skill diagnostics, readiness analytics, AI mentoring, and campus hiring. Architected a modular Node.js/Express REST API backed by Prisma ORM and Supabase PostgreSQL (43 tables) with JWT/RBAC auth, Cloudinary, Brevo SMTP, server-graded MCQs, explainable skill-fit matching, DPDP consent controls, and Gemini AI roadmaps—deployed on Vercel & Render via GitHub Actions CI/CD.",
+      image: "/skillbridge.png",
+      tech: ["React", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "Prisma", "Gemini AI"],
+      github: "https://github.com/PriyanshuCoder2004/SkillBridge",
+      live: "https://skill-bridge-htx8.vercel.app/"
+    },
+    {
+      id: 2,
       title: "HireFlow AI - Job Search Assistant",
       description: "Architected an AI-powered job search assistant featuring resume analysis, job tracking, interview preparation, and automated cover letter generation. Developed 20+ scalable REST APIs and managed 8 MongoDB collections to support end-to-end recruitment workflows, building an AI-driven job matching engine.",
       image: "/hireflow.png",
@@ -95,7 +107,7 @@ export const portfolioData = {
       live: "https://github.com/PriyanshuCoder2004/HireFlow-Ai-"
     },
     {
-      id: 2,
+      id: 3,
       title: "Developer Saathi AI - Serverless Dev Learning Hub",
       description: "Built an AI-powered developer learning platform featuring modules for technical tutoring, document summarization, code debugging, and quiz generation. Architected a 100% serverless AWS backend using 5 Lambda microservices, API Gateway, Cognito, DynamoDB, S3, and Bedrock with English/Hindi AI interactions.",
       image: "/devsaathi.png",
@@ -104,7 +116,7 @@ export const portfolioData = {
       live: "https://dev-saathi-ai-all-in-one-platform.vercel.app"
     },
     {
-      id: 3,
+      id: 4,
       title: "Resume Ranker AI - Semantic Resume Screener",
       description: "Built a GenAI-powered resume screening and ranking platform utilizing TF-IDF vectorization, Cosine Similarity, and Google Gemini API to parse and rank candidate profiles. Designed a custom NLP pipeline achieving 99.2% alignment accuracy and integrated a RAG recruiter Q&A assistant.",
       image: "/resumeranker.png",
@@ -113,7 +125,7 @@ export const portfolioData = {
       live: "https://resume-ranker-ai-7not.onrender.com"
     },
     {
-      id: 4,
+      id: 5,
       title: "Swiggy Clone - Modern Food Ordering Web App",
       description: "A fully responsive food ordering web application replicating Swiggy's core features. Includes dynamic restaurant listings, filterable menus, interactive food search, and reactive cart management with optimized React state cycles.",
       image: "/swiggy.png",
